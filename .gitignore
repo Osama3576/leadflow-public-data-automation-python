@@ -1,0 +1,35 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+
+# Secret credentials
+credentials/google-service-account.json
+*.json.key
+*.pem
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/*.log
+
+# Local output files
+data/raw/*.json
+data/cleaned/*.json
+data/exports/*.csv
+data/exports/*.xlsx
+data/exports/*_summary.json
